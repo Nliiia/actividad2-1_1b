@@ -1,11 +1,11 @@
 # Explicación de los pasos seguidos para almacenar un Blog Jekyll en un Bucket de AWS  
 ## 1  Preparación del sitio
 1. Configura _config.yml con baseurl: "" y url: "http://NOMBRE-BUCKET.s3-websiteREGION.amazonaws.com".  
-![1](/images/1.png)
+![1](images/1.png)
 
 2. Construye el sitio: bundle exec jekyll build
 3. Comprueba que _site/index.html y _site/404.html existen.  
-![2](/images/2.png)  
+![2](images/2.png)  
 ## 2  Creación y configuración del bucket en el servicio S3 de AWS
 1. Crea un bucket con un nombre único (NOMBRE-BUCKET): iaw-actividad21-1B-apellido-nombre, en la región de trabajo.  
 ![3](/images/3.png)  
